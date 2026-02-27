@@ -1,0 +1,45 @@
+-- ============================================================
+-- Fieldwise -- species_content seed data
+-- Run this AFTER supabase-schema.sql.
+-- Paste your species rows below, following the template.
+-- scientific_name must match iNaturalist taxon.name exactly.
+-- ============================================================
+
+-- Template (copy, fill in, uncomment, then run):
+--
+-- insert into public.species_content (
+--   scientific_name,
+--   common_name,
+--   description,
+--   what_to_do,
+--   is_dangerous,
+--   danger_label,
+--   is_invasive,
+--   invasive_label,
+--   invasive_action,
+--   invasive_reportable
+-- ) values (
+--   'Genus species',
+--   'Common Name',
+--   'One or two sentences about the species, its look, habitat, and behavior.',
+--   'What the user should do if they encounter it.',
+--   false,         -- set true if dangerous
+--   null,          -- e.g. 'Venomous'  /  'Aggressive'  /  'Disease vector'
+--   false,         -- set true if invasive
+--   null,          -- e.g. 'Invasive'
+--   null,          -- e.g. 'Kill on sight -- report to state ag dept'
+--   false          -- set true to show Report Sighting badge
+-- )
+-- on conflict (scientific_name) do update set
+--   common_name         = excluded.common_name,
+--   description         = excluded.description,
+--   what_to_do          = excluded.what_to_do,
+--   is_dangerous        = excluded.is_dangerous,
+--   danger_label        = excluded.danger_label,
+--   is_invasive         = excluded.is_invasive,
+--   invasive_label      = excluded.invasive_label,
+--   invasive_action     = excluded.invasive_action,
+--   invasive_reportable = excluded.invasive_reportable;
+
+-- ── Add your species rows below this line ────────────────────
+

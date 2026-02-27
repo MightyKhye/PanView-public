@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "PanView",
+    "slug": "fieldwise",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_icon_clean.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#0C4320"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.panview.app",
+      "icon": "./assets/ios-icon.png",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PanView needs your location to show nearby species observations.",
+        "NSCameraUsageDescription": "PanView needs camera access to photograph and identify species.",
+        "NSPhotoLibraryUsageDescription": "PanView needs photo library access to identify species from saved photos.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo_icon_clean.png",
+        "backgroundColor": "#1B5E20"
+      },
+      "package": "com.panview.app",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PanView needs access to photos to identify species.",
+          "cameraPermission": "PanView needs camera access to identify species."
+        }
+      ],
+      [
+        "@rnmapbox/maps",
+        {
+          "RNMapboxMapsVersion": "11.16.2"
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "supabaseUrl": "YOUR_SUPABASE_URL",
+      "supabaseAnonKey": "YOUR_SUPABASE_ANON_KEY",
+      "iNaturalistApiToken": "YOUR_INATURALIST_API_TOKEN",
+      "mapboxPublicToken": "YOUR_MAPBOX_PUBLIC_TOKEN",
+      "eas": {
+        "projectId": "664c9d75-663f-4cae-ba71-a321e36d0b8b"
+      }
+    },
+    "owner": "k-hill"
+  }
+}
